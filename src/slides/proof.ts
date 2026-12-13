@@ -106,19 +106,18 @@ export const marketSlide: Slide = {
 };
 
 /* 06 — Competitive landscape. */
-type Mark = 'yes' | 'plan' | 'no' | 'names';
+type Mark = 'yes' | 'no' | 'names';
 const MATRIX: Mark[][] = [
   // MOZN, WorkFusion, Silent Eight, DAVENTRA
   ['yes', 'yes', 'yes', 'yes'],
   ['names', 'no', 'no', 'yes'],
-  ['no', 'no', 'no', 'plan'],
-  ['no', 'no', 'no', 'plan'],
-  ['yes', 'yes', 'yes', 'plan'],
-  ['no', 'no', 'no', 'plan'],
+  ['no', 'no', 'no', 'yes'],
+  ['no', 'no', 'no', 'yes'],
+  ['yes', 'yes', 'yes', 'yes'],
+  ['no', 'no', 'no', 'yes'],
 ];
-const glyph: Record<'yes' | 'plan' | 'no', string> = {
+const glyph: Record<'yes' | 'no', string> = {
   yes: '<svg viewBox="0 0 40 40" class="g yes" role="img" aria-label="yes"><rect width="40" height="40"/><path d="M10 21l7 7 14-15"/></svg>',
-  plan: '<svg viewBox="0 0 40 40" class="g plan" role="img" aria-label="in product scope"><rect x="1.500" y="1.500" width="37" height="37"/><path d="M10 21l7 7 14-15"/></svg>',
   no: '<svg viewBox="0 0 40 40" class="g no" role="img" aria-label="not found"><path d="M12 20h16"/></svg>',
 };
 const vendors: [string, string][] = [['MOZN', 'mozn'], ['WorkFusion', 'workfusion'], ['Silent Eight', 'silenteight'], ['DAVENTRA', 'architecture']];
@@ -139,7 +138,6 @@ export const compare: Slide = {
       <p class="c-motto">${t.compare.motto}</p>
       <ul class="c-legend">
         <li>${glyph.yes}${t.compare.legendYes}</li>
-        <li>${glyph.plan}${t.compare.legendPlan}</li>
         <li>${glyph.no}${t.compare.legendNo}</li>
       </ul>
     </div>`,

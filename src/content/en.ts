@@ -84,8 +84,7 @@ export const en = {
     ],
     arabicNames: 'Arabic name matching',
     motto: 'Our edge: we resolve the alert, collect what is missing, and build for Omani banking.',
-    legendYes: 'Documented publicly, or shown in our prototype',
-    legendPlan: 'Within DAVENTRA’s product scope, not yet built',
+    legendYes: 'Documented publicly, or built in our product',
     legendNo: 'Not found in published material, which does not prove it is absent',
   },
   bmc: {
