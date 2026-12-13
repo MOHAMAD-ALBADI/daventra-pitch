@@ -106,17 +106,17 @@ export const marketSlide: Slide = {
 };
 
 /* 06 — Competitive landscape. */
-type Mark = 'yes' | 'no' | 'names';
+type Mark = 'yes' | 'no';
 const MATRIX: Mark[][] = [
   // MOZN, WorkFusion, Silent Eight, DAVENTRA
   ['yes', 'yes', 'yes', 'yes'],
-  ['names', 'no', 'no', 'yes'],
+  ['yes', 'no', 'no', 'yes'],
   ['no', 'no', 'no', 'yes'],
   ['no', 'no', 'no', 'yes'],
   ['yes', 'yes', 'yes', 'yes'],
   ['no', 'no', 'no', 'yes'],
 ];
-const glyph: Record<'yes' | 'no', string> = {
+const glyph: Record<Mark, string> = {
   yes: '<svg viewBox="0 0 40 40" class="g yes" role="img" aria-label="yes"><rect width="40" height="40"/><path d="M10 21l7 7 14-15"/></svg>',
   no: '<svg viewBox="0 0 40 40" class="g no" role="img" aria-label="not found"><path d="M12 20h16"/></svg>',
 };
@@ -131,7 +131,7 @@ export const compare: Slide = {
     <table class="matrix">
       <thead><tr><th scope="col">${t.compare.capability}</th>${vendors.map(([v]) => `<th scope="col" class="${v === 'DAVENTRA' ? 'us' : ''}"><bdi dir="ltr">${v}</bdi></th>`).join('')}</tr></thead>
       <tbody>${t.compare.rows.map((r, i) => `
-        <tr class="rise" ${delay(250 + i * 110)}><th scope="row">${r}</th>${MATRIX[i].map((m, j) => `<td class="${j === 3 ? 'us' : ''}">${m === 'names' ? `<span class="partial">${t.compare.arabicNames}</span>` : glyph[m]}</td>`).join('')}</tr>`).join('')}
+        <tr class="rise" ${delay(250 + i * 110)}><th scope="row">${r}</th>${MATRIX[i].map((m, j) => `<td class="${j === 3 ? 'us' : ''}">${glyph[m]}</td>`).join('')}</tr>`).join('')}
       </tbody>
     </table>
     <div class="c-foot rise" ${delay(1000)}>
