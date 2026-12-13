@@ -1,5 +1,6 @@
 import { markSvg, MARK_VIEWBOX } from '../brand/logo';
 import { createField } from '../engine/field';
+import nboLogo from '../assets/nbo-logo.png';
 import { problem } from '../data/financials';
 import { type Slide, delay, num, title } from './types';
 
@@ -16,7 +17,7 @@ export const cover: Slide = {
       <p class="cover-desc rise" ${delay(950)}>${t.cover.tagline}</p>
     </div>
     <div class="cover-mark">${markSvg('', 'DAVENTRA')}</div>
-    <div class="cover-foot rise" ${delay(1200)}><span>${t.cover.event}</span><span>${t.cover.place}</span></div>`,
+    <div class="cover-foot rise" ${delay(1200)}><span class="cover-event"><span class="nbo"><img src="${nboLogo}" alt="NBO" width="164" height="59"></span>${t.cover.event}</span><span>${t.cover.place}</span></div>`,
   mount(el, c) {
     const size = 600;
     const height = (size * MARK_VIEWBOX.h) / MARK_VIEWBOX.w;

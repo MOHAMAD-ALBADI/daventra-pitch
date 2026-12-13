@@ -1,5 +1,6 @@
 import { markSvg, MARK_VIEWBOX } from '../brand/logo';
 import { createField } from '../engine/field';
+import nboLogo from '../assets/nbo-logo.png';
 import { ask } from '../data/financials';
 import { teamOrder, teamPhoto } from '../data/team';
 import { type Slide, delay, fmt, num, title } from './types';
@@ -51,6 +52,7 @@ export const askSlide: Slide = {
     <div class="a-lockup">
       <div class="wordmark rise" dir="ltr" ${delay(1700)}>DAVENTRA</div>
       <p class="a-close rise" ${delay(2000)}>${t.ask.close}</p>
+      <div class="a-nbo rise" ${delay(2100)}><span class="nbo"><img src="${nboLogo}" alt="NBO" width="164" height="59"></span></div>
       <p class="a-note rise" ${delay(2200)}>${t.ask.note}</p>
     </div>`,
   mount(el, c) {

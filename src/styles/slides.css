@@ -12,6 +12,13 @@
 .cover-desc { font-size: 26px; color: var(--muted); margin-top: 28px; }
 .cover-foot { position: absolute; bottom: 80px; inset-inline: 140px; display: flex; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 30px; font-size: 24px; color: var(--muted); }
 
+/* The hackathon host's logo, unaltered, on a white plate so its colours hold on dark slides. */
+.nbo { display: inline-block; background: #fff; border-radius: 8px; padding: 10px 16px; line-height: 0; }
+.nbo img { display: block; }
+.cover-event { display: flex; align-items: center; gap: 24px; }
+.cover-foot { align-items: center; }
+.a-nbo { margin-top: 26px; }
+
 /* 02 problem */
 .p-head { position: absolute; top: 108px; inset-inline-start: 120px; width: 900px; }
 .sl-2 .title { font-size: 66px; }
