@@ -1,0 +1,25 @@
+{
+  "name": "daventra-deck",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test:data": "node scripts/check-financials.mjs",
+    "shots": "node scripts/screenshots.mjs",
+    "test:e2e": "node scripts/e2e.mjs",
+    "pdf": "node scripts/export-pdf.mjs",
+    "build:private": "tsc --noEmit && vite build --mode private"
+  },
+  "devDependencies": {
+    "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
+    "@fontsource/inter": "^5.3.2",
+    "@fontsource/sora": "^5.3.1",
+    "playwright-core": "^1.66.0",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules
+*.log
+dist
+dist-private
+# Never published: judge appendix, internal notes, spreadsheets, local captures
+src/private
+finance
+docs
+*.xlsx
+dist-private
+scripts/check-private.mjs
